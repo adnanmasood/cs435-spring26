@@ -11,8 +11,8 @@ The tokenization part works by replacing sensitive data with unique identificati
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/AlphaAnas/Tokenization-and-Masking---Generative-AI---08
-cd Tokenization-and-Masking---Generative-AI---08
+git clone https://github.com/adnanmasood/cs435-spring26.git
+cd CS435_Lecture8_Assignment/Assignment_0_Tokenization_and_Masking
 ```
 
 ---

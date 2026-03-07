@@ -11,7 +11,7 @@ import re
 import os
 
 # When run standalone, execute Part A first to get the dependencies
-from src.part_a_tokenization import main as run_part_a, DeTokenizeCard
+from part_a_tokenization import main as run_part_a, DeTokenizeCard
 
 
 # ─────────────────────────────────────────────────────────────────────────────
