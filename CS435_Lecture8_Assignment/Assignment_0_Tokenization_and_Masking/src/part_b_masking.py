@@ -11,7 +11,13 @@ import re
 import os
 
 # When run standalone, execute Part A first to get the dependencies
-from part_a_tokenization import main as run_part_a, DeTokenizeCard
+# Handle both standalone execution and execution from main.py
+try:
+    # Try relative import first (when run from main.py)
+    from src.part_a_tokenization import main as run_part_a, DeTokenizeCard
+except ImportError:
+    # Fall back to direct import (when run standalone)
+    from part_a_tokenization import main as run_part_a, DeTokenizeCard
 
 
 # ─────────────────────────────────────────────────────────────────────────────

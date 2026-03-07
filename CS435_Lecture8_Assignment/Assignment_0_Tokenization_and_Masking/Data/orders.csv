@@ -1,0 +1,2 @@
+order_id,customer_name,email,phone,card_number,billing_zip,amount
+ORD-001,Azfar,azfar@example.com,555-1234,4111111111111111,12345,999.99

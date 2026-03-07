@@ -22,12 +22,16 @@ def CardAlreadyTokenized(ccNum, vault_df):
     # Normalize the input card number
     clean_ccNum = "".join(filter(str.isdigit, str(ccNum)))
 
+    clean_ccNum = int(clean_ccNum)  # Convert to integer for comparison
+ 
     if vault_df.empty:
         return False, None
 
     # Check if card exists in vault
     existing_record = vault_df.loc[vault_df["card_number"] == clean_ccNum]
+    print("EXISTING RECORD CHECK:", existing_record)
     if not existing_record.empty:
+        print("  [LOG] Card number already tokenized, retrieving existing token.")
         token = existing_record["card_token"].values[0]
         return True, token
 
@@ -123,8 +127,10 @@ def main(orders_path):
     ):
         try:
             vault = pd.read_csv("Data/tokenize_vault.csv")
+            print("[LOG] Vault loaded successfully.")
         except (pd.errors.EmptyDataError, pd.errors.ParserError):
             # Handle empty or corrupted file
+            print("[LOG] Vault file is empty or corrupted. Starting with an empty vault.")
             vault = pd.DataFrame(columns=["card_token", "card_number"])
     else:
         vault = pd.DataFrame(columns=["card_token", "card_number"])
