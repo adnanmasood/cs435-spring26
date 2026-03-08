@@ -1,0 +1,6 @@
+timestamp,user,role,action,result,detail
+2026-03-08T15:35:36.339101Z,admin_user,admin,load_view,ALLOWED,21 columns returned
+2026-03-08T15:35:36.344896Z,dr_johnson,clinician,load_view,ALLOWED,16 columns returned
+2026-03-08T15:35:36.346216Z,analyst_sara,analyst,load_view,ALLOWED,13 columns returned
+2026-03-08T15:35:36.346510Z,intern_bob,intern,load_view,DENIED,Intern role has no data access permissions
+2026-03-08T15:35:36.346518Z,hacker_xyz,superuser,load_view,DENIED,Unknown role 'superuser'
