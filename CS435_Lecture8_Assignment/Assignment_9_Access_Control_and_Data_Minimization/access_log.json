@@ -1,0 +1,42 @@
+[
+  {
+    "timestamp": "2026-03-08T15:35:36.339101Z",
+    "user": "admin_user",
+    "role": "admin",
+    "action": "load_view",
+    "result": "ALLOWED",
+    "detail": "21 columns returned"
+  },
+  {
+    "timestamp": "2026-03-08T15:35:36.344896Z",
+    "user": "dr_johnson",
+    "role": "clinician",
+    "action": "load_view",
+    "result": "ALLOWED",
+    "detail": "16 columns returned"
+  },
+  {
+    "timestamp": "2026-03-08T15:35:36.346216Z",
+    "user": "analyst_sara",
+    "role": "analyst",
+    "action": "load_view",
+    "result": "ALLOWED",
+    "detail": "13 columns returned"
+  },
+  {
+    "timestamp": "2026-03-08T15:35:36.346510Z",
+    "user": "intern_bob",
+    "role": "intern",
+    "action": "load_view",
+    "result": "DENIED",
+    "detail": "Intern role has no data access permissions"
+  },
+  {
+    "timestamp": "2026-03-08T15:35:36.346518Z",
+    "user": "hacker_xyz",
+    "role": "superuser",
+    "action": "load_view",
+    "result": "DENIED",
+    "detail": "Unknown role 'superuser'"
+  }
+]
